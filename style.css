@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f7;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+div {
+    width: 600px;
+    background-color: white;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+table {
+    width: 100%;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 6px;
+
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.25);
+}
+
+input[type="radio"] {
+    width: auto;
+    margin-right: 5px;
+}
+
+label {
+    font-size: 15px;
+    color: #333;
+}
+
+button {
+    padding: 10px 25px;
+    margin-top: 15px;
+    margin-right: 10px;
+
+    border: none;
+    border-radius: 6px;
+
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:first-of-type {
+    background-color: #007bff;
+    color: white;
+}
+
+button:first-of-type:hover {
+    background-color: #0056b3;
+}
+
+button:last-of-type {
+    background-color: #dc3545;
+    color: white;
+}
+
+button:last-of-type:hover {
+    background-color: #b02a37;
+}
